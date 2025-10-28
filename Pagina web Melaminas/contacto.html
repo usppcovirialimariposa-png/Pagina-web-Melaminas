@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto - Universal Tableros & Más</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="img/logo.jpg" alt="Logo" class="logo-img">
+        <h2>Universal Tableros & Más</h2>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)" class="dropdown-toggle">Productos</a>
+            <ul class="dropdown-menu">
+              <li><a href="pelikano.html">Pelikano</a></li>
+              <li><a href="hispanos.html">Hispanos</a></li>
+            </ul>
+          </li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Contáctanos</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>¿Listo para comenzar tu proyecto?</h3>
+          <p>Estamos aquí para ayudarte con asesoría personalizada, cotizaciones y soporte técnico.</p>
+          <p><strong>📞 Teléfono:</strong> +51 988 393 388</p>
+          <p><strong>✉️ Email:</strong> info@universaltableros.com</p>
+          <p><strong>📍 Dirección:</strong> Av. Huancavelica 1093, Huancayo 12004</p>
+          <a href="https://wa.me/51988393388" target="_blank" class="btn-primary" style="display: inline-block; margin-top: 15px;">
+            📱 Escríbenos por WhatsApp
+          </a>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Tu nombre completo" required>
+          <input type="email" placeholder="Tu correo electrónico" required>
+          <input type="tel" placeholder="Tu número de teléfono">
+          <textarea placeholder="Cuéntanos sobre tu proyecto..." rows="5" required></textarea>
+          <button type="submit" class="btn-primary">Enviar Mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Universal Tableros & Más</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('✅ ¡Gracias por tu mensaje! Nos pondremos en contacto contigo pronto.');
+      this.reset();
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

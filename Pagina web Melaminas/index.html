@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Universal Tableros & Más - Lo mejor para tu proyecto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="img/logo.jpg" alt="Logo" class="logo-img">
+        <h2>Universal Tableros & Más</h2>
+      </div>
+      <nav class="nav">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li class="dropdown">
+            <a href="javascript:void(0)" class="dropdown-toggle">Productos</a>
+            <ul class="dropdown-menu">
+              <li><a href="pelikano.html">Pelikano</a></li>
+              <li><a href="hispanos.html">Hispanos</a></li>
+            </ul>
+          </li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Carrusel automático con 3 imágenes y solo botón "Ver Catálogo" -->
+<section class="hero-carousel">
+  <div class="carousel-wrapper">
+    <div class="carousel-slides" id="carouselSlides">
+      <!-- Diapositiva 1 -->
+      <div class="carousel-slide active" style="background-image: url('img/fondo3.jpg');">
+        <div class="carousel-content">
+          <h1>LO MEJOR PARA TU PROYECTO</h1>
+          <p>Descubre la más amplia variedad de melaminas en stock. Te asesoramos en diseño, acabados y cortes.</p>
+          <a href="productos.html" class="btn-primary">Ver Catálogo</a>
+        </div>
+      </div>
+      <!-- Diapositiva 2 -->
+          <div class="carousel-slide active" style="background-image: url('img/fondo2.jpg');">
+        <div class="carousel-content">
+          <h1>LO MEJOR PARA TU PROYECTO</h1>
+          <p>Descubre la más amplia variedad de melaminas en stock. Te asesoramos en diseño, acabados y cortes.</p>
+          <a href="productos.html" class="btn-primary">Ver Catálogo</a>
+        </div>
+      </div>
+      <!-- Diapositiva 3 -->
+        <div class="carousel-slide active" style="background-image: url('img/fondo1.jpg');">
+        <div class="carousel-content">
+          <h1>LO MEJOR PARA TU PROYECTO</h1>
+          <p>Descubre la más amplia variedad de melaminas en stock. Te asesoramos en diseño, acabados y cortes.</p>
+          <a href="productos.html" class="btn-primary">Ver Catálogo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Indicadores (puntos) -->
+  <div class="carousel-indicators" id="carouselIndicators"></div>
+</section>
+<!-- =================== TESTIMONIOS =================== -->
+<section class="testimonials">
+  <h2>Lo que dicen nuestros clientes</h2>
+  <div class="testimonial-cards">
+    <div class="testimonial-card">
+      <img src="img/perfil/perfil.jpeg" alt="María G." class="client-photo">
+      <p>“Universal Tableros nos ayudó a elegir la melamina perfecta para nuestro proyecto de cocina. ¡Quedamos encantados!”</p>
+      <strong>Isabel Quilca</strong>
+    </div>
+    <div class="testimonial-card">
+      <img src="img/perfil/perfil1.jpeg" alt="Carlos R." class="client-photo">
+      <p>“El servicio es rápido, el asesoramiento excelente y los acabados impecables. ¡Los recomiendo sin dudar!”</p>
+      <strong>Juan Mercado, Constructor independiente</strong>
+    </div>
+  </div>
+</section>
+
+<!-- =================== VIDEO CORTO =================== -->
+<section class="video-section">
+  <h2>Mira cómo trabajamos</h2>
+  <div class="video-placeholder">
+    <a href="https://youtu.be/DNcVE8L417s" target="_blank" rel="noopener noreferrer">
+      <img src="img/video.png" alt="Ver nuestro proceso en YouTube" class="video-image">
+      <div class="overlay">
+        <div class="play-button">▶</div>
+        <p>Ver video en YouTube</p>
+      </div>
+    </a>
+  </div>
+  <p>Descubre nuestro proceso de corte, acabado y entrega personalizada.</p>
+</section>
+<!-- =================== UBICACIÓN / MAPA INTERACTIVO (ahora arriba del footer) =================== -->
+<section class="location-section">
+  <h2>Visítanos en nuestra tienda</h2>
+  <div class="location-flex">
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3983.902372542843!2d-75.58273332493324!3d6.247281295509779!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4429a0e4e4c0a1%3A0x4f5d3d7a3e5a4b9f!2sUniversal%20Tableros!5e0!3m2!1ses!2sco!4v1730130000000!5m2!1ses!2sco" 
+        width="100%" 
+        height="300" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+    <div class="address-info">
+      <h3>📍 Nuestra dirección</h3>
+      <p>Av. Tahuantinsuyo 3705, Huancayo 12007</p>
+      <p>📞 Teléfono: +51 310 123 4567</p>
+      <p>🕒 Horario: Lunes a Viernes 8am - 6pm | Sábados 9am - 2pm</p>
+      <a href="https://maps.app.goo.gl/ScrGLJgKQhFmfmtaA" target="_blank" class="btn-map">Cómo llegar →</a>
+    </div>
+  </div>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer class="footer">
+  <div class="container">
+    <p>&copy; 2025 Universal Tableros & Más. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
